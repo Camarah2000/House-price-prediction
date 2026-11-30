@@ -30,6 +30,7 @@ Ce projet consiste à développer un modèle de Machine Learning capable de pré
 
 ## Modèle utilisé
 Régression linéaire.
+Random Forest Regression
 
 ## Évaluation
 Les performances sont évaluées à l'aide de métriques telles que MAE, MSE et R², selon les calculs réalisés dans le projet.
