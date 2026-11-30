@@ -32,11 +32,5 @@ Régression linéaire.
 ## Évaluation
 Les performances sont évaluées à l'aide de métriques telles que MAE, MSE et R², selon les calculs réalisés dans le projet.
 
-## Installation
-
-```bash
-pip install -r requirements.txt
-```
-
 ## Auteur
 Projet personnel de Machine Learning réalisé dans le cadre de mon apprentissage de la Data Science.
