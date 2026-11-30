@@ -6,10 +6,12 @@ Ce projet consiste à développer un modèle de Machine Learning capable de pré
 
 ## Objectifs
 - Explorer et analyser les données immobilières.
-- Nettoyer et préparer les données.
 - Identifier les caractéristiques qui influencent les prix.
 - Entraîner un modèle de régression.
-- Évaluer les performances du modèle.
+- la prediction
+- evaluaton du modèle
+- utilisation le modèle pour prédire une nouvelle maison
+- la comparaison entre la regression linéaire et le random forest Regression
 
 ## Technologies utilisées
 - Python
